@@ -25,8 +25,8 @@ A modern, animated website built with React, GSAP, and Tailwind CSS, inspired by
 1. Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd GSAP-Awwwards-Website-main
+git clone https://github.com/aashishgrinds/Awwwards-can
+cd Awwwards-can
 ```
 
 2. Install dependencies:
@@ -88,8 +88,6 @@ src/
 - **Benefit Section**: Feature highlights with animated cards
 - **Testimonial Section**: Customer reviews with carousel functionality
 - **Footer Section**: Comprehensive site navigation and information
-
-
 
 ## 🙏 Acknowledgments
 
